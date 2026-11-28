@@ -1,0 +1,5 @@
+homepage: "https://contacts.comeriver.com/integrations/gtm"
+documentation: "https://github.com/comeriver/contacts-chat-gtm-template#readme"
+versions:
+  - sha: a1b7c06662da2095fa8e72d3087c6789d64c7bf8
+    changeNotes: First release.
